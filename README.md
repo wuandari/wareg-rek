@@ -84,9 +84,9 @@ ok CSV aman & rekap
 ## 👥 Tim Pengembang & Mata Kuliah
 * **Program Studi:** S1 Pendidikan Teknologi Informasi — Fakultas Teknik, Universitas Negeri Surabaya
 * **Mata Kuliah:** Struktur Data
-* **Dosen Pengampu:** \Bapak Muhammad Sonhaji Akbar, S.Pd., M.Kom\
+* **Dosen Pengampu:** Bapak Muhammad Sonhaji Akbar, S.Pd., M.Kom
 * **Anggota Kelompok:**
-  1. \Fitri Wulandari\ — \[25050974056\]
-  2. \Aulia Revalin\ — \[25050974046\]
-  3. \Vania Pusparani\ — \[25050974062\]
-  4. \Azidni Taftazani Amirullah Uchsan\ — \[25050974040\]
+  1. Fitri Wulandari — \[25050974056\]
+  2. Aulia Revalin — \[25050974046\]
+  3. Vania Pusparani — \[25050974062\]
+  4. Azidni Taftazani Amirullah Uchsan — \[25050974040\]
